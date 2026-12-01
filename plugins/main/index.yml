@@ -199,7 +199,7 @@
   name: Scene Backfill
   metadata:
     description: "Fills metadata-only scenes via Jackett/Prowlarr and qBittorrent/Motrix, or via Whisparr v3; finished files are scanned in place and linked back."
-  version: 1.2.1
-  date: 2026-11-30 21:30:09
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/SceneBackfill-v1.2.1/SceneBackfill-v1.2.1.zip
-  sha256: c20b29efcd2ca7418a43366fe5e86f861ef6dc43fc2907e8821b7e3290b62a14
+  version: 1.2.2
+  date: 2026-12-01 21:35:32
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/SceneBackfill-v1.2.2/SceneBackfill-v1.2.2.zip
+  sha256: c110107eed46d571700de6fd0aff6773c7c10ba29ccf2759491bc1ee188b9050
