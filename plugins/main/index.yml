@@ -26,10 +26,10 @@
   name: sceneGallerySync
   metadata:
     description: "Automatically creates galleries for scenes with matching metadata, cover, and fanart images"
-  version: 1.9.10
-  date: 2026-11-23 00:27:35
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneGallerySync-v1.9.10/sceneGallerySync-v1.9.10.zip
-  sha256: 18ebd01bad6f55052da0cef4f77e7036e83ae63e00100af22c14d2a7e2d034b7
+  version: 1.9.11
+  date: 2026-12-05 21:47:12
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneGallerySync-v1.9.11/sceneGallerySync-v1.9.11.zip
+  sha256: 52502fa07dcc3c12beffd8e60077c57335ae40cf95b418e98463c4fb567adf52
 - id: studioTools
   name: Studio Tools
   metadata:
