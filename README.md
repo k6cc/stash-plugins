@@ -82,6 +82,7 @@ https://k6cc.github.io/stash-plugins/plugins/main/index.yml
 - stashDiscover（仅标准库，无需 pip 安装；需已配置 stash-box 实例，Jackett 找资源与 qBittorrent / Motrix / Whisparr 推送可选）
 - Scene Backfill（仅标准库，无需 pip 安装；需 Jackett/Prowlarr + qBittorrent/Motrix，或 Whisparr v3）
 - ImageMetaSync（需 `requests`）
+- JavShotsAuto（仅标准库，无需 pip 安装；需 Python 3）
 
 **Docker 部署**：Stash 官方镜像已预装 Python。
 
