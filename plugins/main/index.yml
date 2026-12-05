@@ -203,3 +203,12 @@
   date: 2026-12-04 19:46:36
   path: https://github.com/k6cc/stash-jav-tools/releases/download/SceneBackfill-v1.3.0/SceneBackfill-v1.3.0.zip
   sha256: d48679ecb382dff19ace084bcd3a460ce88cf146deb0b2f81b3dff2ed63b2c2d
+
+- id: JavShotsAuto
+  name: JavShotsAuto
+  metadata:
+    description: "Downloads JAV screenshots and both jacket covers from r18.dev next to the scene file, scans them into Stash, then links a gallery and the series group. Requires Python 3."
+  version: 0.0.0
+  date: 2026-12-05 16:36:38
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/JavShotsAuto-v0.0.0/JavShotsAuto-v0.0.0.zip
+  sha256: 0000000000000000000000000000000000000000000000000000000000000000

@@ -38,6 +38,7 @@ https://k6cc.github.io/stash-plugins/plugins/main/index.yml
 | Xenith I18n | 3.2.1 | Python + UI | 演员与场景的 Elo 对决评分与排行榜（Xenith 多语言重构，中文名「争锋」，中文/英文跟随 Stash 界面语言） | [stash-i18n](https://github.com/k6cc/stash-i18n) |
 | stashDiscover | 2.9.15 | Python + UI | 演员页 / 工作室页「发现」标签 + 主导航「发现」页：找出 stash-box 上本地未拥有的场景，浏览、加入库、找资源、推送下载（qBittorrent / Motrix / Whisparr） | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
 | ImageMetaSync | 1.0.4 | 纯后台 | 把场景元数据（演员/工作室/日期/tag/标题/番号）回填到图库图片（封面/fanart/剧照），多演员/无演员图库跳过 | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
+| JavShotsAuto | 0.0.0 | 纯后台 | 按番号从 r18.dev 抓剧照与横竖两版封面，落盘扫描入库后建图库、关联场景与合集（Group） | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
 | Peekaboo | 1.1.2 | 纯 UI | 把所有封面/缩略图/视频画面换成生成的 SVG 图案（不是模糊），可连标题/简介/人名/别名/标签一起遮，stashDiscover / SceneBackfill 的界面一并覆盖；悬停或按住 Shift 临时露原图，可设定是否连文字一起露 | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
 | Scene Backfill | 1.3.0 | Python + UI | 把只有元数据、没有文件的场景补齐：搜资源、交给 qBittorrent / Motrix 或 Whisparr，完成后把文件关联回原场景；全程不搬动文件 | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
 | Collapsable Plugin Settings I18n | 0.11.3-1 | 纯 UI | 「设置 → 插件」与「设置 → 任务 → 插件任务」的插件分组提供全部折叠/全部展开、默认状态与排序，并可用滑块代替启用/禁用按钮（需 Stash 自身支持分组折叠；Collapsable Plugin Settings 多语言重构，中文/英文跟随 Stash 界面语言） | [stash-i18n](https://github.com/k6cc/stash-i18n) |
@@ -127,7 +128,7 @@ https://k6cc.github.io/stash-plugins/plugins/main/index.yml
 | [binge-cn](https://github.com/k6cc/binge-cn) | Binge 插件源码 + Release |
 | [nfoSceneParser-jav](https://github.com/k6cc/nfoSceneParser-jav) | nfoSceneParser 插件源码 + Release |
 | [stash-i18n](https://github.com/k6cc/stash-i18n) | 第三方插件汉化版（i18n）源码 + Release |
-| [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) | sceneTranslate + sceneGallerySync + studioTools + JavStashLinker + performerMerge + tagMerge + Auto 系列 + sceneTranslateAuto + javstashAutofill+ + stashDiscover + ImageMetaSync + peekaboo + SceneBackfill 源码 + Release |
+| [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) | sceneTranslate + sceneGallerySync + studioTools + JavStashLinker + performerMerge + tagMerge + Auto 系列 + sceneTranslateAuto + javstashAutofill+ + stashDiscover + ImageMetaSync + peekaboo + SceneBackfill + JavShotsAuto 源码 + Release |
 
 ## License
 
