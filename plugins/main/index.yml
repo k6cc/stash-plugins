@@ -153,11 +153,11 @@
 - id: ImageMetaSync
   name: ImageMetaSync
   metadata:
-    description: "Copies scene metadata (performers, studio, date, tags, title, code, urls) onto that scene's gallery images. Galleries without exactly one performer are skipped. Requires Python and requests."
-  version: 1.0.4
-  date: 2026-11-01 01:16:35
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/ImageMetaSync-v1.0.4/ImageMetaSync-v1.0.4.zip
-  sha256: 5267ec964df70dffcf96f4ab713ed3b07238f260b48805fa56996c15b9855db0
+    description: "Copies scene metadata (performers, studio, date, tags, title, code, urls) onto that scene's gallery images. Galleries without exactly one performer are skipped unless allowed in the settings. Requires Python and requests."
+  version: 1.0.5
+  date: 2026-12-05 21:46:44
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/ImageMetaSync-v1.0.5/ImageMetaSync-v1.0.5.zip
+  sha256: 8955c142b2b25c24c1f16d68e4dc25edab2c3413bd776713e2703c629b725acc
 
 - id: CollapsablePluginSettingsI18n
   name: Collapsable Plugin Settings I18n
