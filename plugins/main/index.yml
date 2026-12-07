@@ -67,10 +67,10 @@
   name: Tag Merge Auto
   metadata:
     description: "Auto-merge new tags into canonical Chinese tags from the local tag_merge_map.json. Hook on tag create plus manual full-scan and stash_id fill tasks."
-  version: 1.2.6
-  date: 2026-12-05 21:45:13
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/tagMergeAuto-v1.2.6/tagMergeAuto-v1.2.6.zip
-  sha256: 866051df2f9d3d95b85fd493b998b269e02a0a77828402c41561510736d0af9c
+  version: 1.2.7
+  date: 2026-12-07 12:08:40
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/tagMergeAuto-v1.2.7/tagMergeAuto-v1.2.7.zip
+  sha256: 88b1902f7d4655738957c7c414da56c9a948a2782282e8ba7cab90b2ebfc384d
 - id: studioToolsAuto
   name: Studio Tools Auto
   metadata:
