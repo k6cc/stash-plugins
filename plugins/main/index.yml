@@ -18,10 +18,10 @@
   name: Scene Translate
   metadata:
     description: "Add one-click translate buttons to scene, image & gallery edit pages. Supports Google Free (proxy-free), Google API, Microsoft, Baidu, DeepL (official & DeepLX), and OpenAI engines. Settings configurable from Stash plugin UI."
-  version: 2.9.5
-  date: 2026-11-11 00:21:00
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneTranslate-v2.9.5/sceneTranslate-v2.9.5.zip
-  sha256: 92e24fa56d1358dacbd979e8873d2dc3fafa66961f6e2f95f2802eff681916a0
+  version: 2.9.6
+  date: 2026-12-07 10:41:10
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneTranslate-v2.9.6/sceneTranslate-v2.9.6.zip
+  sha256: 3ac1ba12564c858177f77a24cbf9b70f531f739498984ff267d19fda884462f2
 - id: sceneGallerySync
   name: sceneGallerySync
   metadata:
