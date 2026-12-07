@@ -83,10 +83,10 @@
   name: Scene Translate Auto
   metadata:
     description: "Auto-translate scene title & details to the target language on scene create/update (hook), plus a manual full-scan task for existing scenes. Python backend only, no UI injection. Reuses translation engines from Scene Translate."
-  version: 1.3.5
-  date: 2026-12-07 10:41:10
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneTranslateAuto-v1.3.5/sceneTranslateAuto-v1.3.5.zip
-  sha256: 9301d9ed662ff9566cc1cf36c14bd1e08418c1e13bd283d205ca15ef7c4a03c8
+  version: 1.3.6
+  date: 2026-12-07 11:23:10
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneTranslateAuto-v1.3.6/sceneTranslateAuto-v1.3.6.zip
+  sha256: f61326319cfb1d1cda21149fe4a9baa3c64edbdbf1e2aac7cb89345e3e49777a
 - id: javstashAutofill+
   name: Javstash Autofill+
   metadata:
