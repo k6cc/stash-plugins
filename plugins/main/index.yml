@@ -145,10 +145,10 @@
   name: stashDiscover
   metadata:
     description: "Finds scenes on your stash-box instances that your library doesn't own yet — a Discover tab on performer and studio pages, plus a Discover page for new releases from the performers and studios you follow. Browse, save, find download sources, and push to qBittorrent, Motrix, or Whisparr."
-  version: 2.9.31
-  date: 2026-12-10 02:47:29
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.9.31/stashDiscover-v2.9.31.zip
-  sha256: 085dbdc9e0c53229f68ec701335df500995303deba54c0604f53c5bc98c06ea2
+  version: 2.9.32
+  date: 2026-12-10 10:37:03
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.9.32/stashDiscover-v2.9.32.zip
+  sha256: 0eadbb80c7d49605def74e1ef401ad7e5a416fdb9d87a659e12ea146cb619925
 
 - id: ImageMetaSync
   name: ImageMetaSync
