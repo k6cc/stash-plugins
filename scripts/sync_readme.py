@@ -7,6 +7,10 @@ parses each plugin's `name`/`version`, then rewrites the version column of the
 "## 包含的插件" table rows whose plugin name matches. No-op when versions
 already match (idempotent). Only the version cell is touched; other columns and
 the rest of the file are left as-is.
+
+Pre-release versions (anything containing `-`, e.g. `2.10.0-rc1`) are ignored:
+the README table always shows the latest *stable* version, while index.yml may
+temporarily carry an rc entry that Stash can install.
 """
 import io
 import re
@@ -36,7 +40,9 @@ def parse_index(text):
             current_name = m.group(1).strip()
             continue
         m = re.match(r"^\s+version:\s*([0-9][0-9A-Za-z._-]*)", line)
-        if m and current_name:
+        # 预发布版本（2.10.0-rc1 / -betaN …）不进 README：README 只反映正式版。
+        # index.yml 里的 rc 条目照样能被 Stash 读到（安装/升级用），README 表不动。
+        if m and current_name and "-" not in m.group(1):
             versions[current_name] = m.group(1)
     return versions
 
