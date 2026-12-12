@@ -6,6 +6,7 @@
   date: 2026-10-18 07:10:38
   path: https://github.com/k6cc/binge-cn/releases/download/v0.10.9/binge-v0.10.9.zip
   sha256: 3f16ef60533915feff85f92eb68160606f079701482176ef2a1eb7eec39ef6f8
+
 - id: nfoSceneParser
   name: nfoSceneParser
   metadata:
@@ -14,6 +15,7 @@
   date: 2026-11-23 01:40:45
   path: https://github.com/k6cc/nfoSceneParser-jav/releases/download/v1.7.3/nfoSceneParser-v1.7.3.zip
   sha256: 867f9e1dc5b9ae87112a538b03ce9db7f838f38c3e4e1b7d9982b6676d73e58c
+
 - id: sceneTranslate
   name: Scene Translate
   metadata:
@@ -22,6 +24,7 @@
   date: 2026-12-07 10:41:10
   path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneTranslate-v2.9.6/sceneTranslate-v2.9.6.zip
   sha256: 3ac1ba12564c858177f77a24cbf9b70f531f739498984ff267d19fda884462f2
+
 - id: sceneGallerySync
   name: sceneGallerySync
   metadata:
@@ -30,6 +33,7 @@
   date: 2026-12-07 13:35:47
   path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneGallerySync-v1.9.12/sceneGallerySync-v1.9.12.zip
   sha256: 41bf250736a02c9a55c0b75c960c23521686f922d56c71a66338252a0a162b69
+
 - id: studioTools
   name: Studio Tools
   metadata:
@@ -38,6 +42,7 @@
   date: 2026-10-27 10:23:21
   path: https://github.com/k6cc/stash-jav-tools/releases/download/studioTools-v1.5.10/studioTools-v1.5.10.zip
   sha256: 3c233f22e453417e4c4b64026973dfb818990f6e2bc2bfa1e99bacbdf7634a32
+
 - id: JavStashLinker
   name: JavStashLinker
   metadata:
@@ -46,6 +51,7 @@
   date: 2026-12-02 19:50:49
   path: https://github.com/k6cc/stash-jav-tools/releases/download/JavStashLinker-v1.6.0/JavStashLinker-v1.6.0.zip
   sha256: 28e3706e4253379c37ac805b39205c1e7df0827722700f9c009a80fbda72684c
+
 - id: performerMerge
   name: Performer Merge
   metadata:
@@ -54,6 +60,7 @@
   date: 2026-10-27 10:24:01
   path: https://github.com/k6cc/stash-jav-tools/releases/download/performerMerge-v1.6.7/performerMerge-v1.6.7.zip
   sha256: 7f54658bd93e1d4a97a292f883637c3be120232f1daee2a58eae335450bca99c
+
 - id: tagMerge
   name: Tag Merge
   metadata:
@@ -71,6 +78,7 @@
   date: 2026-12-07 12:08:40
   path: https://github.com/k6cc/stash-jav-tools/releases/download/tagMergeAuto-v1.2.7/tagMergeAuto-v1.2.7.zip
   sha256: 88b1902f7d4655738957c7c414da56c9a948a2782282e8ba7cab90b2ebfc384d
+
 - id: studioToolsAuto
   name: Studio Tools Auto
   metadata:
@@ -79,6 +87,7 @@
   date: 2026-12-07 12:08:49
   path: https://github.com/k6cc/stash-jav-tools/releases/download/studioToolsAuto-v1.1.5/studioToolsAuto-v1.1.5.zip
   sha256: 144a8f1d9aacc9214cad8ecd07751cff74be29fdaea2f77617a007c6bdc74580
+
 - id: sceneTranslateAuto
   name: Scene Translate Auto
   metadata:
@@ -87,6 +96,7 @@
   date: 2026-12-07 11:23:10
   path: https://github.com/k6cc/stash-jav-tools/releases/download/sceneTranslateAuto-v1.3.6/sceneTranslateAuto-v1.3.6.zip
   sha256: f61326319cfb1d1cda21149fe4a9baa3c64edbdbf1e2aac7cb89345e3e49777a
+
 - id: javstashAutofill+
   name: Javstash Autofill+
   metadata:
