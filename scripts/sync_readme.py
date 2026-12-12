@@ -28,12 +28,20 @@ def parse_index(text):
 
     Each top-level entry starts with `- id: ...` at column 0; its `name:`
     and `version:` fields are indented by two spaces.
+
+    `<plugin>-RC` entries (opt-in test builds) are skipped entirely: README
+    tracks stable plugins only.
     """
     versions = {}
     current_name = None
+    in_rc_entry = False
     for line in text.splitlines():
-        if re.match(r"^-\s+id:\s*\S+", line):
+        m = re.match(r"^-\s+id:\s*(\S+)", line)
+        if m:
             current_name = None  # new entry
+            in_rc_entry = m.group(1).endswith("-RC")
+            continue
+        if in_rc_entry:
             continue
         m = re.match(r"^\s+name:\s*(.+?)\s*$", line)
         if m:
@@ -41,7 +49,7 @@ def parse_index(text):
             continue
         m = re.match(r"^\s+version:\s*([0-9][0-9A-Za-z._-]*)", line)
         # 预发布版本（2.10.0-rc1 / -betaN …）不进 README：README 只反映正式版。
-        # index.yml 里的 rc 条目照样能被 Stash 读到（安装/升级用），README 表不动。
+        # index.yml 里的 rc 条目照样能被 Stash 读到（安装用），README 表不动。
         if m and current_name and "-" not in m.group(1):
             versions[current_name] = m.group(1)
     return versions

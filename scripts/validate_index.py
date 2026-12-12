@@ -61,6 +61,10 @@ def readme_drift(entries: list[dict], readme: str) -> list[str]:
 
     for entry in entries:
         name = str(entry["name"])
+        # `<插件>-RC` 是测试版独立条目，故意不进 README（README 只反映正式版）。
+        # 其余字段仍按正式版口径校验。
+        if str(entry["id"]).endswith("-RC"):
+            continue
         if name not in table:
             problems.append(f"{name}: missing from the 包含的插件 table")
         if name not in deps:
@@ -92,10 +96,6 @@ def main(argv: list[str]) -> int:
             '       a description with ": " inside must be quoted'
         )
     if not isinstance(entries, list) or not entries:
-        # rc 源在两次 rc 之间可以是空的（正式版发布时把条目取走），main 不行
-        if isinstance(entries, list) and target.resolve().parent.name == "rc":
-            print(f"OK: {target} — empty rc source")
-            return 0
         return fail(f"{target} must be a non-empty list of plugin entries")
 
     seen: set[str] = set()
