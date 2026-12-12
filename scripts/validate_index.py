@@ -92,6 +92,10 @@ def main(argv: list[str]) -> int:
             '       a description with ": " inside must be quoted'
         )
     if not isinstance(entries, list) or not entries:
+        # rc 源在两次 rc 之间可以是空的（正式版发布时把条目取走），main 不行
+        if isinstance(entries, list) and target.resolve().parent.name == "rc":
+            print(f"OK: {target} — empty rc source")
+            return 0
         return fail(f"{target} must be a non-empty list of plugin entries")
 
     seen: set[str] = set()
