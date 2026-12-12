@@ -227,7 +227,7 @@
   name: stashDiscover-RC
   metadata:
     description: "Test build of the stashDiscover feature branch, not the stable release — uninstall the stable stashDiscover before installing it (both share the same plugin id, so the test build is silently skipped otherwise), and reinstall stashDiscover from the same source to go back."
-  version: 2.10.0-rc4
-  date: 2026-12-12 16:31:01
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.10.0-rc4/stashDiscover-v2.10.0-rc4.zip
-  sha256: 31b861f00a0a5147af120b99592794f6f1093acf182647950ea43d2420f8d54a
+  version: 2.10.1-rc1
+  date: 2026-12-12 18:47:13
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.10.1-rc1/stashDiscover-v2.10.1-rc1.zip
+  sha256: 4bc6a6c7f7119b0ce5fd349ad6119ffab144412edb4cf027ab7a70d70c427a94
