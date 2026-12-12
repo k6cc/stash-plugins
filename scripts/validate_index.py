@@ -111,7 +111,9 @@ def main(argv: list[str]) -> int:
             return fail(f"{plugin_id}: sha256 must be 64 lowercase hex characters")
 
     readme = target.resolve().parents[2] / "README.md"
-    if readme.exists():
+    # rc 源（plugins/rc/index.yml）故意不进 README：README 只反映正式版，
+    # 否则读者会照着表去装一个未收敛的测试版。
+    if readme.exists() and target.resolve().parent.name == "main":
         drift = readme_drift(entries, readme.read_text(encoding="utf-8"))
         if drift:
             return fail(
@@ -119,7 +121,7 @@ def main(argv: list[str]) -> int:
                 + "\n       ".join(drift)
             )
 
-    print(f"OK: {target} — {len(entries)} entries, YAML parses, README in sync")
+    print(f"OK: {target} — {len(entries)} entries, YAML parses")
     return 0
 
 
