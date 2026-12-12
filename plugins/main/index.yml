@@ -212,3 +212,12 @@
   date: 2026-12-07 12:09:12
   path: https://github.com/k6cc/stash-jav-tools/releases/download/JavShotsAuto-v1.0.5/JavShotsAuto-v1.0.5.zip
   sha256: bef2e4d84286f4aeda139d51ce8423467c38db7a2995abd42727cff73075c4d3
+
+- id: stashDiscover-RC
+  name: stashDiscover-RC
+  metadata:
+    description: "Test build of the stashDiscover feature branch, not the stable release — uninstall the stable stashDiscover before installing it (both share the same plugin id, so the test build is silently skipped otherwise), and reinstall stashDiscover from the same source to go back."
+  version: 2.10.0-rc4
+  date: 2026-12-12 14:25:30
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.10.0-rc4/stashDiscover-v2.10.0-rc4.zip
+  sha256: 4140e2ed800f4f0994d3b40eeaa7f5e9d1d166f78c5807b33c5f601f7d033e86
