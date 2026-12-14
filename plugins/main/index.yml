@@ -128,10 +128,10 @@
   name: Insights I18n
   metadata:
     description: "统计页数据仪表盘：你 / 操作 / 库 / 文件与画质 / 元数据健康 / 收藏（装有 Movies Toolkit 时另有影片），界面文案跟随 Stash 界面语言（中文/英文）。"
-  version: 2.17.2-1
-  date: 2026-12-06 23:05:34
-  path: https://github.com/k6cc/stash-i18n/releases/download/InsightsI18n-v2.17.2-1/InsightsI18n-v2.17.2-1.zip
-  sha256: 1b030e7bafd3f16285670c016ca4d3c84902e4bac947b852ab11909e64d7a618
+  version: 2.19.1-1
+  date: 2026-12-15 00:13:58
+  path: https://github.com/k6cc/stash-i18n/releases/download/InsightsI18n-v2.19.1-1/InsightsI18n-v2.19.1-1.zip
+  sha256: fc8dbef17221b6d1769ab3c385a870033cd187d8f8bf332e9b5129b8130de59b
 
 - id: AscensionI18n
   name: Ascension I18n
