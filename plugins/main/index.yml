@@ -173,10 +173,10 @@
   name: Collapsable Plugin Settings I18n
   metadata:
     description: "为「设置 → 插件」与「设置 → 任务 → 插件任务」的插件分组提供全部折叠 / 全部展开、默认状态与排序，并可选用滑块代替启用/禁用按钮（需 Stash 自身支持分组折叠），界面文案跟随 Stash 界面语言（中文/英文）。"
-  version: 0.11.3-1
-  date: 2026-11-22 04:11:48
-  path: https://github.com/k6cc/stash-i18n/releases/download/CollapsablePluginSettingsI18n-v0.11.3-1/CollapsablePluginSettingsI18n-v0.11.3-1.zip
-  sha256: fca36c6cf985cdc1763804be35e0f5e008ef5008e80ef589f7bf5bd589ec77c9
+  version: 0.12.4-1
+  date: 2026-12-15 00:15:24
+  path: https://github.com/k6cc/stash-i18n/releases/download/CollapsablePluginSettingsI18n-v0.12.4-1/CollapsablePluginSettingsI18n-v0.12.4-1.zip
+  sha256: c04127a115d1f020028c5e0fa444227bd62d085ec1ed712ae7f01b70da5c3cf3
 
 - id: OCheevsI18n
   name: O Cheevs I18n
