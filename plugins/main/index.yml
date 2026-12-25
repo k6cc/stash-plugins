@@ -154,7 +154,7 @@
 - id: stashDiscover
   name: stashDiscover
   metadata:
-    description: "Finds scenes on your stash-box instances that your library doesn't own yet — a Discover tab on performer and studio pages, plus a Discover page for new releases from the performers and studios you follow. Browse, save, find download sources, and push to qBittorrent, Motrix, or Whisparr."
+    description: "Finds unowned scenes on your stash-box instances through Discover tabs and a Discover page, with backfill and download-source search."
   version: 2.10.1
   date: 2026-12-12 20:54:19
   path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.10.1/stashDiscover-v2.10.1.zip
@@ -226,7 +226,7 @@
 - id: stashDiscover-RC
   name: stashDiscover-RC
   metadata:
-    description: "Test build of the stashDiscover feature branch, not the stable release — uninstall the stable stashDiscover before installing it (both share the same plugin id, so the test build is silently skipped otherwise), and reinstall stashDiscover from the same source to go back."
+    description: "Test build of stashDiscover; uninstall the stable stashDiscover before installing (same plugin id), and reinstall the stable release to go back."
   version: 2.10.1-rc1
   date: 2026-12-12 18:47:13
   path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.10.1-rc1/stashDiscover-v2.10.1-rc1.zip
