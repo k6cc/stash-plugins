@@ -218,10 +218,10 @@
   name: JavShotsAuto
   metadata:
     description: "Downloads screenshots for JAV scenes into extrafanart/, saves portrait and landscape jackets next to the file, scans them into Stash, then links a gallery and the series group. Requires Python 3."
-  version: 1.0.5
-  date: 2026-12-07 12:09:12
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/JavShotsAuto-v1.0.5/JavShotsAuto-v1.0.5.zip
-  sha256: bef2e4d84286f4aeda139d51ce8423467c38db7a2995abd42727cff73075c4d3
+  version: 1.0.6
+  date: 2026-12-25 17:03:57
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/JavShotsAuto-v1.0.6/JavShotsAuto-v1.0.6.zip
+  sha256: 320eee275c769408f890de06d93d0d4ea82e62b1b8aa35e0f6a4144c2bdebf4d
 
 - id: stashDiscover-RC
   name: stashDiscover-RC
