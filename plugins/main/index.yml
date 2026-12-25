@@ -228,6 +228,6 @@
   metadata:
     description: "Test build of stashDiscover; uninstall the stable stashDiscover before installing (same plugin id), and reinstall the stable release to go back."
   version: 3.0.0-rc1
-  date: 2026-12-25 12:16:25
+  date: 2026-12-25 12:40:05
   path: https://github.com/k6cc/stashDiscover/releases/download/stashDiscover-v3.0.0-rc1/stashDiscover-v3.0.0-rc1.zip
-  sha256: 713cd768d60223e4250f4f1aea63a75ae65d12b7510d447c4889547823c939a9
+  sha256: 57af8756959ac8b1feaccc0275368fc3ab23c461747dda76c9d8aeeb46e20a59
