@@ -200,10 +200,10 @@
   name: Peekaboo
   metadata:
     description: "Masks every cover, thumbnail and video frame with generated SVG art instead of a blur, and can hide titles, descriptions, names, tags, the tab title and copied text. The original can be revealed on demand. Nothing in the library is modified."
-  version: 1.1.2
-  date: 2026-11-29 21:31:56
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/peekaboo-v1.1.2/peekaboo-v1.1.2.zip
-  sha256: 80ad742b9ede3561212a9e589a62b9d40259bc98d0a5ae38500b536eca07f153
+  version: 1.1.3
+  date: 2026-12-28 07:27:40
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/peekaboo-v1.1.3/peekaboo-v1.1.3.zip
+  sha256: 56569ec6ed7175e20e1333b11dc3f61058fa877fec2dbdf649444ee2b97e51fd
 
 - id: SceneBackfill
   name: Scene Backfill
