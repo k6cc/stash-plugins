@@ -110,10 +110,10 @@
   name: O Stats I18n
   metadata:
     description: 为统计页加入 O 统计与观看时长追踪，界面文案跟随 Stash 界面语言（中文/英文）。
-  version: 2.3.0-1
-  date: 2026-11-07 03:15:56
-  path: https://github.com/k6cc/stash-i18n/releases/download/oStatsI18n-v2.3.0-1/oStatsI18n-v2.3.0-1.zip
-  sha256: 12c25912a505fa464525f8ac1349757b4ae862bcb74ce8916be94a191542972c
+  version: 2.5.0-1
+  date: 2026-12-28 07:18:28
+  path: https://github.com/k6cc/stash-i18n/releases/download/oStatsI18n-v2.5.0-1/oStatsI18n-v2.5.0-1.zip
+  sha256: 44ebe601988fb827f4e7658472c2e8f1137f4809427fb97d715c3d856262028f
 
 - id: LockdownI18n
   name: Lockdown I18n
