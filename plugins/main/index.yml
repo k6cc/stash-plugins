@@ -101,10 +101,10 @@
   name: Javstash Autofill+
   metadata:
     description: "Autofills new scenes and performers from JAVStash, matching scenes by file hash. A manual task backfills existing scenes."
-  version: 1.3.9
-  date: 2026-12-25 05:18:29
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/javstashAutofill+-v1.3.9/javstashAutofill+-v1.3.9.zip
-  sha256: 878b9daa10c3301db2983ea6396418f340984b03eeb7dbed10da8a665cea54a6
+  version: 1.3.10
+  date: 2026-12-28 07:27:08
+  path: https://github.com/k6cc/stash-jav-tools/releases/download/javstashAutofill+-v1.3.10/javstashAutofill+-v1.3.10.zip
+  sha256: 36ae06bee8fe06017017c1bbe881797bb1509d3dcb7d1dbf5c6aee3bf2c76ad4
 
 - id: oStatsI18n
   name: O Stats I18n
