@@ -36,7 +36,7 @@ https://k6cc.github.io/stash-plugins/plugins/main/index.yml
 | Insights I18n | 2.17.2-1 | 纯 UI | 统计页数据仪表盘：你/操作/库/文件与画质/元数据健康/收藏（Insights 多语言重构，中文/英文跟随 Stash 界面语言） | [stash-i18n](https://github.com/k6cc/stash-i18n) |
 | Ascension I18n | 1.4.1-4 | Python + UI | 演员与场景的评级/分档系统（Ascension 多语言重构，中文/英文跟随 Stash 界面语言） | [stash-i18n](https://github.com/k6cc/stash-i18n) |
 | Xenith I18n | 3.2.1 | Python + UI | 演员与场景的 Elo 对决评分与排行榜（Xenith 多语言重构，中文名「争锋」，中文/英文跟随 Stash 界面语言） | [stash-i18n](https://github.com/k6cc/stash-i18n) |
-| stashDiscover | 2.10.1 | Python + UI | 演员页 / 工作室页「发现」标签 + 主导航「发现」页：找出 stash-box 上本地未拥有的场景，浏览、加入库、找资源、推送下载（qBittorrent / Motrix / Whisparr） | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
+| stashDiscover | 2.10.1 | Python + UI | 浏览 stash-box 源站场景、演员与工作室，追踪新作并管理入库与补档 | [stashDiscover](https://github.com/k6cc/stashDiscover) |
 | ImageMetaSync | 1.0.7 | 纯后台 | 把场景元数据（演员/工作室/日期/tag/标题/番号）回填到图库图片（封面/fanart/剧照），多演员/无演员图库跳过 | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
 | JavShotsAuto | 1.0.8 | 纯后台 | 按番号从 r18.dev 抓剧照与横竖两版封面，落盘扫描入库后建图库、关联场景与合集（Group） | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
 | Peekaboo | 1.1.3 | 纯 UI | 把所有封面/缩略图/视频画面换成生成的 SVG 图案（不是模糊），可连标题/简介/人名/别名/标签一起遮，stashDiscover / SceneBackfill 的界面一并覆盖；悬停或按住 Shift 临时露原图，可设定是否连文字一起露 | [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) |
@@ -129,7 +129,8 @@ https://k6cc.github.io/stash-plugins/plugins/main/index.yml
 | [binge-cn](https://github.com/k6cc/binge-cn) | Binge 插件源码 + Release |
 | [nfoSceneParser-jav](https://github.com/k6cc/nfoSceneParser-jav) | nfoSceneParser 插件源码 + Release |
 | [stash-i18n](https://github.com/k6cc/stash-i18n) | 第三方插件汉化版（i18n）源码 + Release |
-| [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) | sceneTranslate + sceneGallerySync + studioTools + JavStashLinker + performerMerge + tagMerge + Auto 系列 + sceneTranslateAuto + javstashAutofill+ + stashDiscover + ImageMetaSync + peekaboo + SceneBackfill + JavShotsAuto 源码 + Release |
+| [stashDiscover](https://github.com/k6cc/stashDiscover) | stashDiscover 插件源码 + Release |
+| [stash-jav-tools](https://github.com/k6cc/stash-jav-tools) | sceneTranslate + sceneGallerySync + studioTools + JavStashLinker + performerMerge + tagMerge + Auto 系列 + sceneTranslateAuto + javstashAutofill+ + ImageMetaSync + peekaboo + SceneBackfill + JavShotsAuto 源码 + Release（stashDiscover V2 已归档） |
 
 ## License
 
