@@ -154,11 +154,11 @@
 - id: stashDiscover
   name: stashDiscover
   metadata:
-    description: "Finds unowned scenes on your stash-box instances through Discover tabs and a Discover page, with backfill and download-source search."
-  version: 2.10.1
-  date: 2026-12-12 20:54:19
-  path: https://github.com/k6cc/stash-jav-tools/releases/download/stashDiscover-v2.10.1/stashDiscover-v2.10.1.zip
-  sha256: 1aa8278c17fdace857ec6602753262b226ec9a06fdc60da5fa7c046b4c6472c1
+    description: "Browse scenes, performers, and studios from stash-box sources, track new releases, and manage imports and backfill."
+  version: 3.0.0
+  date: 2027-01-01 03:13:58
+  path: https://github.com/k6cc/stashDiscover/releases/download/stashDiscover-v3.0.0/stashDiscover-v3.0.0.zip
+  sha256: e96cf5880a4bf56e5906f398ad54aba8aed6a43cbb0abaaf227d4bc69392abf1
 
 - id: ImageMetaSync
   name: ImageMetaSync
