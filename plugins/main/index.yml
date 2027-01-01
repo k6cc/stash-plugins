@@ -155,10 +155,10 @@
   name: stashDiscover
   metadata:
     description: "Browse scenes, performers, and studios from stash-box sources, track new releases, and manage imports and backfill."
-  version: 3.0.0
-  date: 2027-01-01 03:13:58
-  path: https://github.com/k6cc/stashDiscover/releases/download/stashDiscover-v3.0.0/stashDiscover-v3.0.0.zip
-  sha256: e96cf5880a4bf56e5906f398ad54aba8aed6a43cbb0abaaf227d4bc69392abf1
+  version: 3.0.1
+  date: 2027-01-01 08:06:36
+  path: https://github.com/k6cc/stashDiscover/releases/download/stashDiscover-v3.0.1/stashDiscover-v3.0.1.zip
+  sha256: 347acb6e6c57a193d223c876e3fa8bdfe74d2ec299b16c85a3ea64965d306538
 
 - id: ImageMetaSync
   name: ImageMetaSync
